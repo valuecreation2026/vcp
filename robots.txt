@@ -3,3 +3,7 @@ Allow: /
 Disallow: /profile/
 
 Sitemap: https://vcpipo.com/sitemap.xml
+
+# AI/LLM 안내
+# 사이트 요약: https://vcpipo.com/llms.txt
+# 콘텐츠 피드: https://vcpipo.com/feed.xml
