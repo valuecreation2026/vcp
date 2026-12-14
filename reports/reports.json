@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:03:42.093Z",
+ "updated": "2026-12-14T05:48:48.032Z",
  "items": [
   {
    "id": "energy-2026-11",
@@ -175,6 +175,41 @@
    "pdf": "reports/VCP-자본산업시장동향-2026-11_v1.pdf",
    "cover": "reports/covers/capital-2026-11.png",
    "published": "2026-12-01"
+  },
+  {
+   "id": "insight-2026-12",
+   "seriesKey": "산업인사이트트렌드",
+   "series": "산업 인사이트 트렌드",
+   "month": "2026-12",
+   "issue": "2026년 12월호",
+   "version": 1,
+   "title": "산업 인사이트 트렌드 2026년 12월호",
+   "thesis": "<strong>이번 호의 결론 — 2027년 사업계획의 기준이 ‘성과의 증명’에서 ‘비용과 제약의 관리’로 옮겨 갔습니다.</strong> 한국 딜로이트 그룹의 『Deloitte Trend Tracker』 2026년 12월호와 그 Featured 리포트 6편, Deloitte Global의 『TMT Predictions 2027』을 VCP가 요약하고 국내 기술기업과 투자 관점의 시사점을 더했습니다.",
+   "summary": "VCP 월간 시장·기술 동향 2026년 12월호 — 딜로이트 인사이트 『Deloitte Trend Tracker』 12월호와 Featured 리포트 6편, Deloitte Global 『TMT Predictions 2027』 요약: 미국 중간선거 후 관세는 상수·세액공제와 예산은 변수, AI 토큰 TCO 역전(연 490억·670억·840억 토큰), 메모리 부족 2029년 완화, 지속가능성 투자 ROI 우위 응답 77%와 국내 기술기업·투자 관점의 시사점.",
+   "facts": [
+    [
+     "3년 누적 TCO, API ÷ 자체 AI 팩토리",
+     "약 2.1배"
+    ],
+    [
+     "AI 팩토리가 최저가 되는 연간 토큰",
+     "840억"
+    ],
+    [
+     "메모리 부족 완화 시점",
+     "2029년"
+    ],
+    [
+     "지속가능성 투자 ROI 우위 응답",
+     "77%"
+    ]
+   ],
+   "source": "딜로이트 인사이트 2026년 12월호",
+   "pages": 16,
+   "sizeMB": 1.1,
+   "pdf": "reports/VCP-산업인사이트트렌드-2026-12_v1.pdf",
+   "cover": "reports/covers/insight-2026-12.png",
+   "published": "2026-12-14"
   }
  ]
 }
