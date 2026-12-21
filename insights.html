@@ -470,10 +470,35 @@
     const toggleBtn = document.getElementById('mobile-toggle'), closeBtn = document.getElementById('mobile-close'), drawer = document.getElementById('mobile-menu');
     toggleBtn?.addEventListener('click', () => drawer.classList.add('open'));
     closeBtn?.addEventListener('click', () => drawer.classList.remove('open'));
+    // 분류 칩 이름 — 대시보드가 만드는 원본 값을 화면에서만 바꿔 표시
+    const KIND_LABEL = { '기술 동향': '기술 동향', '동향': '산업 동향', '시장 동향': '시장 동향' };
+    document.querySelectorAll('#series-filter .series-chip').forEach((b) => {
+      const k = b.dataset.s;
+      if (k && KIND_LABEL[k]) b.textContent = KIND_LABEL[k];
+    });
+
+    // 분류 필터 — 카드의 data-kind 와 비교 (data-series 가 아님)
+    function applySeriesFilter(kind) {
+      document.querySelectorAll('.report').forEach((r) => {
+        r.style.display = !kind || r.dataset.kind === kind ? '' : 'none';
+      });
+      // 해당 분류가 없는 월 묶음은 통째로 숨기고, 편수 표기도 보이는 수로 맞춤
+      document.querySelectorAll('.month-group').forEach((g) => {
+        const shown = [...g.querySelectorAll('.report')].filter((r) => r.style.display !== 'none').length;
+        g.style.display = shown ? '' : 'none';
+        g.querySelectorAll('*').forEach((el) => {
+          el.childNodes.forEach((n) => {
+            if (n.nodeType !== 3 || !/리포트\s*\d+\s*편/.test(n.nodeValue)) return;
+            if (!n.__tpl) n.__tpl = n.nodeValue;
+            n.nodeValue = n.__tpl.replace(/리포트\s*\d+\s*편/, '리포트 ' + shown + '편');
+          });
+        });
+      });
+    }
     document.getElementById('series-filter')?.addEventListener('click', (e) => {
       const b = e.target.closest('[data-s]'); if (!b) return;
       document.querySelectorAll('.series-chip').forEach((x) => x.classList.toggle('active', x === b));
-      document.querySelectorAll('.report').forEach((r) => (r.style.display = !b.dataset.s || r.dataset.series === b.dataset.s ? '' : 'none'));
+      applySeriesFilter(b.dataset.s);
     });
   </script>
 </body>
