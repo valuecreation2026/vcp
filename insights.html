@@ -500,11 +500,27 @@
     const toggleBtn = document.getElementById('mobile-toggle'), closeBtn = document.getElementById('mobile-close'), drawer = document.getElementById('mobile-menu');
     toggleBtn?.addEventListener('click', () => drawer.classList.add('open'));
     closeBtn?.addEventListener('click', () => drawer.classList.remove('open'));
+    // '코스닥' 분류 — 시리즈명이 '코스닥'으로 시작하는 리포트를 묶고, 칩을 '전체' 바로 뒤에 추가
+    document.querySelectorAll('.report').forEach((r) => {
+      if ((r.dataset.series || '').startsWith('코스닥')) r.dataset.kind = '코스닥';
+    });
+    const chipBar = document.getElementById('series-filter');
+    if (chipBar && document.querySelector('.report[data-kind="코스닥"]') && !chipBar.querySelector('[data-s="코스닥"]')) {
+      const c = document.createElement('button');
+      c.className = 'series-chip'; c.dataset.s = '코스닥'; c.textContent = '코스닥';
+      chipBar.querySelector('[data-s=""]').after(c);
+    }
+
     // 분류 칩 이름 — 대시보드가 만드는 원본 값을 화면에서만 바꿔 표시
     const KIND_LABEL = { '기술 동향': '기술 동향', '동향': '산업 동향', '시장 동향': '시장 동향' };
     document.querySelectorAll('#series-filter .series-chip').forEach((b) => {
       const k = b.dataset.s;
       if (k && KIND_LABEL[k]) b.textContent = KIND_LABEL[k];
+    });
+    // 카드 배지도 칩과 같은 이름으로 표시
+    document.querySelectorAll('.report').forEach((r) => {
+      const badge = r.querySelector('span.rounded-full'), k = r.dataset.kind;
+      if (badge && k) badge.textContent = KIND_LABEL[k] || k;
     });
 
     // 분류 필터 — 카드의 data-kind 와 비교 (data-series 가 아님)
