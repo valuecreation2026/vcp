@@ -4,54 +4,81 @@
     <title>VCP Insights — 월간 시장·기술 동향</title>
     <link>https://vcpipo.com/insights</link>
     <atom:link href="https://vcpipo.com/feed.xml" rel="self" type="application/rss+xml" />
-    <description>주식회사 브이씨피(VCP)가 매월 발행하는 에너지·딥테크·산업기술·자본시장 동향 리포트입니다.</description>
+    <description>주식회사 브이씨피(VCP)가 발행하는 코스닥·에너지·딥테크·산업기술·자본시장 동향 리포트입니다.</description>
     <language>ko-KR</language>
     <copyright>© 2026 Value Creation Partners</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0900</lastBuildDate>
     <item>
-      <title>세계 에너지 기술 동향 2026년 11월호</title>
-      <link>https://vcpipo.com/reports/VCP-세계에너지기술동향-2026-11_v1.pdf</link>
-      <guid isPermaLink="false">https://vcpipo.com/insights#energy-2026-11</guid>
-      <pubDate>Thu, 12 Nov 2026 09:00:00 +0900</pubDate>
-      <category>세계 에너지 기술 동향</category>
-      <source url="https://vcpipo.com/feed.xml">VCP Insights</source>
-      <description>VCP 월간 시장·기술 동향 2026년 11월호 — 한국에너지기술평가원(KETEP) 『세계에너지 기술정보 Review』 11월호 요약: 상업용 CCS 운영 113개, BESS 고장률 7년간 −98%, 데이터센터 계통 접속 대기 180GW, 2030 저장목표 822GW와 국내 기술기업·투자 관점의 시사점.</description>
-    </item>
-    <item>
-      <title>딥테크 시장 동향 2026년 11월호</title>
-      <link>https://vcpipo.com/reports/VCP-딥테크시장동향-2026-11_v1.pdf</link>
-      <guid isPermaLink="false">https://vcpipo.com/insights#deeptech-2026-11</guid>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0900</pubDate>
+      <title>딥테크 시장 동향 2026년 12월호</title>
+      <link>https://vcpipo.com/reports/VCP-%EB%94%A5%ED%85%8C%ED%81%AC%EC%8B%9C%EC%9E%A5%EB%8F%99%ED%96%A5-2026-12_v2.pdf</link>
+      <guid isPermaLink="false">https://vcpipo.com/insights#deeptech-2026-12</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
       <category>딥테크 시장 동향</category>
-      <source url="https://vcpipo.com/feed.xml">VCP Insights</source>
-      <description>VCP 월간 시장·기술 동향 2026년 11월호 — 한국과학기술정보연구원(KISTI) 『ASTI 마켓 인사이트』 No.449~458 요약: 예측 유지보수 138.9억→237.9억 달러, RISC-V IP CAGR 20.6%, 핵융합 180억→338억 달러, 열전 모듈·레이더 수위계·점착제 시장과 국내 딥테크 기업·투자 관점의 시사점.</description>
+      <description>VCP 월간 시장·기술 동향 2026년 12월호 — 한국과학기술정보연구원(KISTI) 『ASTI 마켓 인사이트』 No.459~461과 『S&amp;T Policy Report』 No.110~112 요약: 반도체 공정 핵심 소재 732억 달러, 실험실 자동화 63.62억→90.15억 달러(소프트웨어 9.4%), 해양 유래 바이오 소재 104억~109억 달러(2030), AI-Ready 데이터·AI 기술사업화·양자-HPC 정책과 국내 딥테크 기업·투자 관점의 시사점.</description>
     </item>
     <item>
-      <title>산업 인사이트 트렌드 2026년 11월호</title>
-      <link>https://vcpipo.com/reports/VCP-산업인사이트트렌드-2026-11_v1.pdf</link>
-      <guid isPermaLink="false">https://vcpipo.com/insights#insight-2026-11</guid>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
+      <title>코스닥 상장심사 기준 변경 2026년 12월호</title>
+      <link>https://vcpipo.com/reports/VCP-%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%83%81%EC%9E%A5%EC%8B%AC%EC%82%AC%EA%B8%B0%EC%A4%80%EB%B3%80%EA%B2%BD-2026-12_v2.pdf</link>
+      <guid isPermaLink="false">https://vcpipo.com/insights#kosdaqrule-2026-12</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
+      <category>코스닥 상장심사 기준 변경</category>
+      <description>VCP 코스닥 상장심사 기준 변경 리포트(2026년 12월) — 한국거래소가 2026년 12월 21일 공개한 코스닥시장 상장규정 시행세칙 개정안(반도체·방위산업·원자력 맞춤형 질적심사기준, 2027년 1월 시행 예정)과 운영 중인 업종별 맞춤형 질적심사기준 7개 분야, 관리종목 지정 요건 완화, 표준 기술평가모델 개편안(기술모듈 4개→7개, 2027년 2분기 이후 운영)을 정리하고, 기술특례상장을 준비하는 기업의 기술사업계획서·증빙 준비 관점 시사점을 더했습니다.</description>
+    </item>
+    <item>
+      <title>산업 인사이트 트렌드 2026년 12월호</title>
+      <link>https://vcpipo.com/reports/VCP-%EC%82%B0%EC%97%85%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8%ED%8A%B8%EB%A0%8C%EB%93%9C-2026-12_v2.pdf</link>
+      <guid isPermaLink="false">https://vcpipo.com/insights#insight-2026-12</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
       <category>산업 인사이트 트렌드</category>
-      <source url="https://vcpipo.com/feed.xml">VCP Insights</source>
-      <description>VCP 월간 시장·기술 동향 2026년 11월호 — 딜로이트 인사이트·삼일PwC 경영연구원·삼정KPMG 경제연구원의 2026년 10~11월 보고서 6편 통합 요약: 통신 AI 성과 미달·측정 불가 74%, 2026년 AI 데이터센터 투자 약 0.5조 달러, 미국 중간선거 후 5대 기조 유지, Physical AI CAGR 37.5%, 보험 AI 신규 수익 활용 25%와 국내 기술기업·투자 관점의 시사점.</description>
+      <description>VCP 월간 시장·기술 동향 2026년 12월호 — 딜로이트 인사이트 『Deloitte Trend Tracker』 12월호·Featured 리포트·Deloitte Global 『TMT Predictions 2027』과 삼일PwC 경영연구원 12월 발간물 6편(2027 경제전망·Korea Next 8·CES 2027·산업 AI·투자 AI·자동차 재편) 요약: 2027년 한국 성장률 4.1%와 성과의 비대칭, 관세는 상수, AI 토큰 TCO 역전(연 490억·670억·840억 토큰), 메모리 부족 2029년 완화, 산업 AI 운영~확산 15%의 신뢰 격차와 국내 기술기업·투자 관점의 시사점.</description>
+    </item>
+    <item>
+      <title>세계 에너지 기술 동향 2026년 12월호</title>
+      <link>https://vcpipo.com/reports/VCP-%EC%84%B8%EA%B3%84%EC%97%90%EB%84%88%EC%A7%80%EA%B8%B0%EC%88%A0%EB%8F%99%ED%96%A5-2026-12_v1.pdf</link>
+      <guid isPermaLink="false">https://vcpipo.com/insights#energy-2026-12</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>세계 에너지 기술 동향</category>
+      <description>VCP 월간 시장·기술 동향 2026년 12월호 — 한국에너지기술평가원(KETEP) 『세계에너지 기술정보 Review』 12월호 요약: 태양광 BOS 하드웨어 33%가 모듈 31%를 앞섬, 원자력 열병합 열비용 0.042달러/kWh-th, 데이터센터 부하 이동 가능분 3%, 2026년 저장 신규 188GW/535GWh와 국내 기술기업·투자 관점의 시사점.</description>
     </item>
     <item>
       <title>산업·딥테크 기술 동향 2026년 11월호</title>
-      <link>https://vcpipo.com/reports/VCP-산업딥테크기술동향-2026-11_v1.pdf</link>
+      <link>https://vcpipo.com/reports/VCP-%EC%82%B0%EC%97%85%EB%94%A5%ED%85%8C%ED%81%AC%EA%B8%B0%EC%88%A0%EB%8F%99%ED%96%A5-2026-11_v1.pdf</link>
       <guid isPermaLink="false">https://vcpipo.com/insights#indtech-2026-11</guid>
       <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
       <category>산업·딥테크 기술 동향</category>
-      <source url="https://vcpipo.com/feed.xml">VCP Insights</source>
       <description>VCP 월간 시장·기술 동향 2026년 11월호 — KISTI 『ASTI 마켓 인사이트』 No.449~458, KETEP 『세계에너지 기술정보 Review』 11월호, 딜로이트 『Trend Tracker』 11월호·통신 6대 트렌드 종합: 예측 유지보수 138.9억→237.9억 달러, RISC-V IP CAGR 20.6%, BESS 고장률 7년간 −98%, 데이터센터 접속 대기 180GW, 통신 AI 성과 미달·측정 불가 74%와 국내 기술기업·투자 관점의 시사점.</description>
     </item>
     <item>
       <title>자본·산업 시장 동향 2026년 11월호</title>
-      <link>https://vcpipo.com/reports/VCP-자본산업시장동향-2026-11_v1.pdf</link>
+      <link>https://vcpipo.com/reports/VCP-%EC%9E%90%EB%B3%B8%EC%82%B0%EC%97%85%EC%8B%9C%EC%9E%A5%EB%8F%99%ED%96%A5-2026-11_v1.pdf</link>
       <guid isPermaLink="false">https://vcpipo.com/insights#capital-2026-11</guid>
       <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
       <category>자본·산업 시장 동향</category>
-      <source url="https://vcpipo.com/feed.xml">VCP Insights</source>
       <description>VCP 월간 시장·기술 동향 2026년 11월호 — 코스닥·기술특례상장 월간 동향(VCP 집계), KDB 산업은행 월간산업동향 11월호, 삼일PwC 경영연구원(G-Zero 시대의 미국·Physical AI), 삼정KPMG 경제연구원(디지털자산의 새로운 규칙) 종합: 11월 코스닥 신규상장 12개사·기술특례 첫날 평균 −27.4%, 시총 300억 원 기준 2028년 1월 연기, 반도체 수출 564.7억 달러(총수출 49.0%), 기준금리 3.25%, 디지털자산 업무 단위 인가와 국내 기업·투자 관점의 시사점.</description>
+    </item>
+    <item>
+      <title>산업 인사이트 트렌드 2026년 11월호</title>
+      <link>https://vcpipo.com/reports/VCP-%EC%82%B0%EC%97%85%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8%ED%8A%B8%EB%A0%8C%EB%93%9C-2026-11_v1.pdf</link>
+      <guid isPermaLink="false">https://vcpipo.com/insights#insight-2026-11</guid>
+      <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
+      <category>산업 인사이트 트렌드</category>
+      <description>VCP 월간 시장·기술 동향 2026년 11월호 — 딜로이트 인사이트·삼일PwC 경영연구원·삼정KPMG 경제연구원의 2026년 10~11월 보고서 6편 통합 요약: 통신 AI 성과 미달·측정 불가 74%, 2026년 AI 데이터센터 투자 약 0.5조 달러, 미국 중간선거 후 5대 기조 유지, Physical AI CAGR 37.5%, 보험 AI 신규 수익 활용 25%와 국내 기술기업·투자 관점의 시사점.</description>
+    </item>
+    <item>
+      <title>딥테크 시장 동향 2026년 11월호</title>
+      <link>https://vcpipo.com/reports/VCP-%EB%94%A5%ED%85%8C%ED%81%AC%EC%8B%9C%EC%9E%A5%EB%8F%99%ED%96%A5-2026-11_v1.pdf</link>
+      <guid isPermaLink="false">https://vcpipo.com/insights#deeptech-2026-11</guid>
+      <pubDate>Thu, 19 Nov 2026 09:00:00 +0900</pubDate>
+      <category>딥테크 시장 동향</category>
+      <description>VCP 월간 시장·기술 동향 2026년 11월호 — 한국과학기술정보연구원(KISTI) 『ASTI 마켓 인사이트』 No.449~458 요약: 예측 유지보수 138.9억→237.9억 달러, RISC-V IP CAGR 20.6%, 핵융합 180억→338억 달러, 열전 모듈·레이더 수위계·점착제 시장과 국내 딥테크 기업·투자 관점의 시사점.</description>
+    </item>
+    <item>
+      <title>세계 에너지 기술 동향 2026년 11월호</title>
+      <link>https://vcpipo.com/reports/VCP-%EC%84%B8%EA%B3%84%EC%97%90%EB%84%88%EC%A7%80%EA%B8%B0%EC%88%A0%EB%8F%99%ED%96%A5-2026-11_v1.pdf</link>
+      <guid isPermaLink="false">https://vcpipo.com/insights#energy-2026-11</guid>
+      <pubDate>Thu, 12 Nov 2026 09:00:00 +0900</pubDate>
+      <category>세계 에너지 기술 동향</category>
+      <description>VCP 월간 시장·기술 동향 2026년 11월호 — 한국에너지기술평가원(KETEP) 『세계에너지 기술정보 Review』 11월호 요약: 상업용 CCS 운영 113개, BESS 고장률 7년간 −98%, 데이터센터 계통 접속 대기 180GW, 2030 저장목표 822GW와 국내 기술기업·투자 관점의 시사점.</description>
     </item>
   </channel>
 </rss>
